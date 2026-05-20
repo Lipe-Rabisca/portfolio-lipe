@@ -1,0 +1,11 @@
+portfolio-video/
+│
+├── index.html
+├── style.css
+├── script.js
+└── assets/
+    ├── foto-perfil.jpg
+    ├── thumb1.jpg
+    ├── thumb2.jpg
+    ├── thumb3.jpg
+    └── videos/
